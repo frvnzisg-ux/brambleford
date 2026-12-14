@@ -7,9 +7,10 @@ Downloaded from itch.io on 2026-12-13.
 
 | Folder | Pack | Source |
 |---|---|---|
-| `kaykit/characters`, `kaykit/props` | KayKit Adventurers Character Pack 2.0 (Free) | https://kaylousberg.itch.io/kaykit-adventurers |
-| `kaykit/animations` | KayKit Character Animations 1.1 (Free) | https://kaylousberg.itch.io/kaykit-character-animations |
 | `kaykit/forest` | KayKit Forest Nature Pack 1.0 (Free) | https://kaylousberg.itch.io/kaykit-forest |
 
-Only the files the game loads are included. The Baron's men are the pack's hero
-models, re-armed and tinted in code (`src/render/modelFigure.ts`).
+Only the trees, bushes, rocks and grass the game loads are included.
+
+## Own models
+
+`public/assets/own/` holds every character in the game, made for this game by `tools/art/characters.py` (run with Blender). They are original work and belong to the project.
