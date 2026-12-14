@@ -1,16 +1,10 @@
 # Art licences
 
-Everything under `kaykit/` is by Kay Lousberg (www.kaylousberg.com), released under
-Creative Commons Zero (CC0 1.0, http://creativecommons.org/publicdomain/zero/1.0/).
-Free for personal and commercial use; credit is appreciated but not required.
-Downloaded from itch.io on 2026-12-13.
+Every model in the game is original work made for this project and belongs to it.
+No third-party art is included.
 
-| Folder | Pack | Source |
-|---|---|---|
-| `kaykit/forest` | KayKit Forest Nature Pack 1.0 (Free) | https://kaylousberg.itch.io/kaykit-forest |
+- `own/` — the characters, built by `tools/art/characters.py`.
+- `scenery/` — trees, rocks, props and buildings, built by `tools/art/scenery.py`.
 
-Only the trees, bushes, rocks and grass the game loads are included.
-
-## Own models
-
-`public/assets/own/` holds every character in the game, made for this game by `tools/art/characters.py` (run with Blender). They are original work and belong to the project.
+Both scripts run in Blender:
+`blender --background --python tools/art/scenery.py -- public/assets/scenery`
